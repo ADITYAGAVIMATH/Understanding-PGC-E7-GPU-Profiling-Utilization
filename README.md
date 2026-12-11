@@ -52,7 +52,7 @@ python -c "import torch; print('CUDA:', torch.cuda.is_available(), '| GPU:', tor
 
 ### 2. Get the Code
 ```bash
-git clone https://github.com/ADITYAGAVIMATH/PGC-E7-GPU-Profiling-Utilization.git
+git clone https://github.com/ADITYAGAVIMATH/Understanding-PGC-E7-GPU-Profiling-Utilization.git
 cd PGC-E8-Profiling-And-GPU-Utilization
 ```
 
